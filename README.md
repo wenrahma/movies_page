@@ -1,6 +1,6 @@
 # movies_page
 
-A new Flutter project.
+A new Flutter project by Wendi Rahmawan
 
 ## Getting Started
 
